@@ -1,0 +1,50 @@
+IDENTIFICAÇÃO DOS AUTORES – TP1
+Técnicas de Programação 1 – Universidade de Brasília (UnB)
+
+================================================================================
+Matrícula : 222025262
+================================================================================
+
+Disciplina   : Técnicas de Programação 1
+Turma        : T01
+Semestre     : 2025/1
+Professor    : [Nome do Professor]
+
+================================================================================
+DESCRIÇÃO DO PROJETO
+================================================================================
+
+Sistema completo de Gerenciamento de Projetos Scrum desenvolvido em C++,
+seguindo arquitetura em camadas com os módulos:
+
+  - Domínio      : 10 classes com validação rigorosa
+  - Entidade     : 4 classes (Pessoa, Projeto, PlanoDeSprint, HistoriaDeUsuario)
+  - Serviço      : 4 implementações de CRUD com 5 regras de negócio
+  - Apresentação : Interface textual via cin/cout com menus organizados
+
+Funcionalidades: 25 operações cobrindo CRUD completo de todas as entidades,
+autenticação de usuários, controle de permissões por papel, e validação
+das regras de integridade referencial e de negócio do Scrum.
+
+================================================================================
+INSTRUÇÕES PARA COMPILAÇÃO
+================================================================================
+
+Sistema Principal:
+  g++ -std=c++14 -Wall -o app.exe main.cpp dominios.cpp entidades.cpp servicos.cpp apresentacao.cpp
+
+Testes Unitários:
+  g++ -std=c++14 -Wall -o testes.exe testes.cpp dominios.cpp entidades.cpp
+
+Via Code::Blocks:
+  Abrir TP1_222025262.cbp e selecionar o target desejado (Debug/Release/Testes)
+
+================================================================================
+USUÁRIO PADRÃO PARA TESTES
+================================================================================
+
+  Email : admin@admin
+  Senha : Admin1
+  Papel : MESTRE SCRUM
+
+================================================================================

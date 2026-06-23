@@ -1,0 +1,39 @@
+# .gitignore – TP1_222025262
+# ──────────────────────────────────────
+
+# ── Binários gerados ──────────────────
+backend/bin/Debug/
+backend/bin/Release/
+backend/bin/Testes/
+backend/obj/
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# ── Code::Blocks temporários ──────────
+*.layout
+*.depend
+*.cbTemp
+
+# ── Doxygen gerado ────────────────────
+docs/doxygen/
+
+# ── Logs ─────────────────────────────
+logs/*.log
+logs/*.txt
+!logs/.gitkeep
+
+# ── IDEs / Editores ──────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Office temporários ────────────────
+~$*
+
